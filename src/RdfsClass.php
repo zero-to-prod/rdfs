@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Zerotoprod\Rdfs;
 
+use Attribute;
 use Zerotoprod\DataModel\DataModel;
 use Zerotoprod\DataModel\Describe;
 use Zerotoprod\Rdf\Vocabulary;
@@ -19,7 +20,7 @@ use Zerotoprod\Rdf\Vocabulary;
  * resolved predicate IRI — e.g. `RdfsClass::subClassOf ===
  * OwlClass::subClassOf` — so the same RDF context hydrates either model.
  */
-#[\Attribute(\Attribute::TARGET_CLASS)]
+#[Attribute(Attribute::TARGET_CLASS)]
 readonly class RdfsClass
 {
     use DataModel;
